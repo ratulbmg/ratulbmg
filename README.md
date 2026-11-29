@@ -2,8 +2,14 @@
 
 
 ### 🚀 About Me
-
-Software Engineer at Cognizant, originally an Electrical Engineer, self-driven, and I like building things independently (freelanced via Upwork/Fiverr before this). Currently building full-stack and AI-powered products end to end: SaaS platforms, voice tools, and dev tooling. Core stack: React, Next.js, Node/Express, TypeScript, PostgreSQL/MongoDB, Docker, AWS/GCP.
+ 
+Software Engineer at Cognizant, originally an Electrical Engineer — self-driven, and I like building things independently (freelanced via Upwork/Fiverr before this).
+ 
+- 🔭 I'm currently working on **full-stack & AI-powered products**
+- 🌱 I'm currently learning **AI agent workflows**
+- 👯 I'm looking to collaborate on **open-source projects & AI-powered SaaS tools**
+- 💬 Ask me about **React, Next.js, Node/Express, Python, or full-stack architecture**
+- 📫 Reach me via the links below
 
 ### 🌱 Open Source Contributions
 
