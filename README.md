@@ -18,6 +18,11 @@ Software Engineer at Cognizant, originally an Electrical Engineer — self-drive
 - **[#737 — Add camera and microphone usage permission for macOS](https://github.com/crynta/terax-ai/pull/737)** <img src="https://img.shields.io/badge/status-merged-brightgreen?style=flat-square" alt="merged"/>
   Fixed terminal child-processes silently failing to access the camera/mic on macOS by adding the missing `Info.plist` usage strings and a proper `entitlements.plist`, wired into the Tauri bundle config.
 
+**[HACS Default](https://github.com/hacs/default)** <img src="https://img.shields.io/github/stars/hacs/default?style=flat-square&label=" alt="stars" valign="middle"/> — the default repository catalog for the Home Assistant Community Store (HACS)
+
+- **[#15399 — Adds new integration ratulbmg/atomberg-home-assistant](https://github.com/hacs/default/pull/15399)** <img src="https://img.shields.io/badge/status-merged-brightgreen?style=flat-square" alt="merged"/>
+  Added an integration for all Atomberg devices, now available through HACS in Home Assistant.
+
 ### 🛠️ Tech Stack
 
 <p align="center">
